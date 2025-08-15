@@ -1,0 +1,42 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Navbar hover */
+.navbar-brand:hover {
+  color: #40bcc5 !important;
+  transition: color 0.3s ease;
+}
+
+/* Card hover effect */
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(161, 3, 3, 0.15);
+}
+
+/* Footer social icons hover */
+footer a:hover {
+  color: #22c045 !important;
+  transition: color 0.3s ease;
+}
+
+/* Load More Button */
+#loadMore {
+  display: block;
+  margin: 30px auto;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background-color: #0d6efd;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+#loadMore:hover {
+  background-color: #0b5ed7;
+}
+
